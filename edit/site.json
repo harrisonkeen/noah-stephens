@@ -1,0 +1,217 @@
+{
+  "version": 1,
+  "slots": [
+    {
+      "id": "hero",
+      "label": "Hero photo",
+      "kind": "image",
+      "orientation": "portrait",
+      "variants": [],
+      "captions": []
+    },
+    {
+      "id": "scene-1",
+      "label": "Scene 1",
+      "kind": "video",
+      "orientation": "landscape",
+      "variants": [],
+      "captions": [
+        {
+          "id": "title",
+          "label": "Scene title",
+          "max": 40
+        }
+      ]
+    },
+    {
+      "id": "scene-2",
+      "label": "Scene 2",
+      "kind": "video",
+      "orientation": "landscape",
+      "variants": [],
+      "captions": [
+        {
+          "id": "title",
+          "label": "Scene title",
+          "max": 40
+        }
+      ]
+    },
+    {
+      "id": "closeup",
+      "label": "Full-width close-up",
+      "kind": "image",
+      "orientation": "portrait",
+      "variants": [
+        900
+      ],
+      "captions": []
+    },
+    {
+      "id": "feat-1",
+      "label": "Recent role 1",
+      "kind": "poster",
+      "orientation": "portrait",
+      "variants": [
+        400
+      ],
+      "captions": [
+        {
+          "id": "as",
+          "label": "Character line (as \u2026)",
+          "max": 60
+        },
+        {
+          "id": "title",
+          "label": "Title",
+          "max": 120
+        },
+        {
+          "id": "meta",
+          "label": "Type \u00b7 Year",
+          "max": 60
+        }
+      ]
+    },
+    {
+      "id": "feat-2",
+      "label": "Recent role 2",
+      "kind": "poster",
+      "orientation": "portrait",
+      "variants": [
+        400
+      ],
+      "captions": [
+        {
+          "id": "as",
+          "label": "Character line (as \u2026)",
+          "max": 60
+        },
+        {
+          "id": "title",
+          "label": "Title",
+          "max": 120
+        },
+        {
+          "id": "meta",
+          "label": "Type \u00b7 Year",
+          "max": 60
+        }
+      ]
+    },
+    {
+      "id": "feat-3",
+      "label": "Recent role 3",
+      "kind": "poster",
+      "orientation": "portrait",
+      "variants": [
+        400
+      ],
+      "captions": [
+        {
+          "id": "as",
+          "label": "Character line (as \u2026)",
+          "max": 60
+        },
+        {
+          "id": "title",
+          "label": "Title",
+          "max": 120
+        },
+        {
+          "id": "meta",
+          "label": "Type \u00b7 Year",
+          "max": 60
+        }
+      ]
+    },
+    {
+      "id": "photo-1",
+      "label": "Headshot 1",
+      "kind": "image",
+      "orientation": "portrait",
+      "variants": [
+        480,
+        900
+      ],
+      "captions": []
+    },
+    {
+      "id": "photo-2",
+      "label": "Headshot 2",
+      "kind": "image",
+      "orientation": "portrait",
+      "variants": [
+        480,
+        900
+      ],
+      "captions": []
+    },
+    {
+      "id": "photo-3",
+      "label": "Headshot 3",
+      "kind": "image",
+      "orientation": "portrait",
+      "variants": [
+        480,
+        900
+      ],
+      "captions": []
+    },
+    {
+      "id": "photo-4",
+      "label": "Headshot 4",
+      "kind": "image",
+      "orientation": "portrait",
+      "variants": [
+        480,
+        900
+      ],
+      "captions": []
+    },
+    {
+      "id": "photo-5",
+      "label": "Headshot 5",
+      "kind": "image",
+      "orientation": "portrait",
+      "variants": [
+        480,
+        900
+      ],
+      "captions": []
+    },
+    {
+      "id": "photo-6",
+      "label": "Headshot 6",
+      "kind": "image",
+      "orientation": "portrait",
+      "variants": [
+        480,
+        900
+      ],
+      "captions": []
+    }
+  ],
+  "credits": {
+    "fields": [
+      {
+        "id": "title",
+        "label": "Title"
+      },
+      {
+        "id": "role",
+        "label": "Role"
+      },
+      {
+        "id": "year",
+        "label": "Year"
+      }
+    ],
+    "heading": "<h3>{heading}</h3>",
+    "row": "<div class=\"roll-row\"><span class=\"roll-role\">{role}</span><span class=\"roll-title\">{title}{#year}<small>{year}</small>{/year}</span></div>",
+    "group": "{heading}\n        {first}{rest}",
+    "columns": null,
+    "column": null,
+    "joiner": "\n        "
+  }
+}

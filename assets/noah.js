@@ -16,14 +16,15 @@
       if (tab.getAttribute('aria-selected') === 'true') return start();
       tabs.forEach(t => t.setAttribute('aria-selected', t === tab));
       player.pause();
-      player.poster = tab.dataset.poster;
-      player.src = tab.dataset.src;
+      player.poster = tab.getAttribute('poster');
+      player.src = tab.getAttribute('src');
       sec.dispatchEvent(new CustomEvent('scenechange', { detail: tab }));
       start();
     }));
   });
 
-  // ---------- Lightbox: every button inside [data-gallery]; the full-size file is the img's data-full (or src) ----------
+  // ---------- Lightbox: every button inside [data-gallery]; the full-size file is the img's data-full, else its largest srcset entry ----------
+  const largest = img => (img.getAttribute('srcset') || '').split(',').map(c => c.trim().split(/\s+/)).filter(c => c[0]).sort((a, b) => parseInt(b[1]) - parseInt(a[1]))[0]?.[0];
   const frames = [...document.querySelectorAll('[data-gallery] button')];
   if (frames.length) {
     const box = document.createElement('dialog');
@@ -33,7 +34,7 @@
     document.body.append(box);
     const big = box.querySelector('img');
     let at = 0;
-    const show = n => { at = (n + frames.length) % frames.length; const img = frames[at].querySelector('img'); big.src = img.dataset.full || img.currentSrc || img.src; big.alt = img.alt; };
+    const show = n => { at = (n + frames.length) % frames.length; const img = frames[at].querySelector('img'); big.src = img.dataset.full || largest(img) || img.currentSrc || img.src; big.alt = img.alt; };
     frames.forEach((f, n) => f.addEventListener('click', () => { if (f.dataset.noLightbox != null) return; show(n); box.showModal(); document.body.classList.add('locked'); }));
     box.addEventListener('close', () => document.body.classList.remove('locked'));
     box.querySelector('.lb-prev').addEventListener('click', () => show(at - 1));

@@ -259,7 +259,7 @@
 </svg>
 
 <header class="hero" id="top">
-  <div class="hero-photo"><img src="assets/photos/hero-smile.webp" alt="Noah Stephens, smiling, black and white headshot" width="1280" height="1600" fetchpriority="high"></div>
+  <div class="hero-photo"><img data-edit="hero" src="assets/photos/hero-smile.webp" alt="Noah Stephens, smiling, black and white headshot" width="1280" height="1600" fetchpriority="high"></div>
   <div class="sun" aria-hidden="true"></div>
   <canvas class="motes" aria-hidden="true"></canvas>
   <div class="flare" aria-hidden="true"></div>
@@ -281,18 +281,18 @@
     <div class="wrap">
       <div class="sec-head"><p class="kicker">Two scenes</p><h2 class="display" id="scenes-title">Scenes</h2></div>
       <div class="screen">
-        <video playsinline preload="none" disablepictureinpicture poster="assets/video/scene-1.jpg" src="assets/video/scene-1.mp4"></video>
+        <video data-edit="scene-1" playsinline preload="none" disablepictureinpicture poster="assets/video/scene-1.jpg" src="assets/video/scene-1.mp4"></video>
         <button class="reel-start" type="button" aria-label="Play scene"><span><svg viewBox="0 0 10 12" aria-hidden="true"><use href="#play"/></svg></span></button>
       </div>
       <div class="episodes" role="tablist" aria-label="Choose a scene">
-        <button class="ep" role="tab" aria-selected="true" data-src="assets/video/scene-1.mp4" data-poster="assets/video/scene-1.jpg">
-          <span class="ep-thumb"><img src="assets/video/scene-1-thumb.webp" alt="" loading="lazy" width="320" height="180"><svg viewBox="0 0 10 12" aria-hidden="true"><use href="#play"/></svg></span>
-          <span class="ep-text"><span class="ep-no">Scene one</span><span class="ep-title">The living room</span><span class="ep-len">2:16</span></span>
+        <button class="ep" role="tab" aria-selected="true" data-edit="scene-1" src="assets/video/scene-1.mp4" data-edit-poster="scene-1" poster="assets/video/scene-1.jpg">
+          <span class="ep-thumb"><img data-edit-poster="scene-1" src="assets/video/scene-1.jpg" alt="" loading="lazy" width="320" height="180"><svg viewBox="0 0 10 12" aria-hidden="true"><use href="#play"/></svg></span>
+          <span class="ep-text"><span class="ep-no">Scene one</span><span class="ep-title" data-edit-text="scene-1.title">The living room</span><span class="ep-len" data-edit-dur="scene-1">2:16</span></span>
           <em class="ep-state"><span class="s-now">Now playing</span><span class="s-sel">Selected</span></em>
         </button>
-        <button class="ep" role="tab" aria-selected="false" data-src="assets/video/scene-2.mp4" data-poster="assets/video/scene-2.jpg">
-          <span class="ep-thumb"><img src="assets/video/scene-2-thumb.webp" alt="" loading="lazy" width="320" height="180"><svg viewBox="0 0 10 12" aria-hidden="true"><use href="#play"/></svg></span>
-          <span class="ep-text"><span class="ep-no">Scene two</span><span class="ep-title">Late night</span><span class="ep-len">2:33</span></span>
+        <button class="ep" role="tab" aria-selected="false" data-edit="scene-2" src="assets/video/scene-2.mp4" data-edit-poster="scene-2" poster="assets/video/scene-2.jpg">
+          <span class="ep-thumb"><img data-edit-poster="scene-2" src="assets/video/scene-2.jpg" alt="" loading="lazy" width="320" height="180"><svg viewBox="0 0 10 12" aria-hidden="true"><use href="#play"/></svg></span>
+          <span class="ep-text"><span class="ep-no">Scene two</span><span class="ep-title" data-edit-text="scene-2.title">Late night</span><span class="ep-len" data-edit-dur="scene-2">2:33</span></span>
           <em class="ep-state"><span class="s-now">Now playing</span><span class="s-sel">Selected</span></em>
         </button>
       </div>
@@ -300,7 +300,7 @@
   </section>
 
   <section class="closeup" aria-hidden="true">
-    <img srcset="assets/photos/close-up-900.webp 900w, assets/photos/close-up.webp 1600w" sizes="100vw" src="assets/photos/close-up.webp" alt="" loading="lazy" decoding="async" width="1600" height="2400">
+    <img data-edit="closeup" srcset="assets/photos/close-up-900.webp 900w, assets/photos/close-up.webp 1600w" sizes="100vw" src="assets/photos/close-up.webp" alt="" loading="lazy" decoding="async" width="1600" height="2400">
     <div class="glow"></div>
   </section>
 
@@ -308,9 +308,9 @@
     <div class="wrap">
       <div class="sec-head"><p class="kicker">On screen</p><h2 class="display" id="roles-title">Recent roles</h2></div>
       <ul class="roles-list">
-        <li class="role"><a href="https://www.imdb.com/title/tt41379668/" rel="noopener"><span class="role-poster"><img srcset="assets/featured/super-system-400.webp 400w, assets/featured/super-system.webp 824w" sizes="(max-width: 700px) 44vw, 290px" src="assets/featured/super-system.webp" alt="Super System Gets Me 3 Girls poster" loading="lazy" decoding="async" width="824" height="1080"><span class="role-as">as Toby</span></span><span class="role-title">Super System Gets Me 3 Girls</span><span class="role-meta"><span>Vertical drama &middot; 2026</span><b>IMDb &#8599;</b></span></a></li>
-        <li class="role"><a href="https://www.imdb.com/title/tt37284394/" rel="noopener"><span class="role-poster"><img srcset="assets/featured/sleeping-beauty-400.webp 400w, assets/featured/sleeping-beauty.webp 600w" sizes="(max-width: 700px) 44vw, 290px" src="assets/featured/sleeping-beauty.webp" alt="Sleeping Beauty and Three Brothers poster" loading="lazy" decoding="async" width="600" height="797"><span class="role-as">as Zeke</span></span><span class="role-title">Sleeping Beauty and Three Brothers</span><span class="role-meta"><span>Vertical drama &middot; 2025</span><b>IMDb &#8599;</b></span></a></li>
-        <li class="role"><a href="https://www.imdb.com/title/tt38558185/" rel="noopener"><span class="role-poster"><img src="assets/featured/fated-luna.webp" alt="The Scent of My Fated Luna poster" loading="lazy" decoding="async" width="600" height="762"><span class="role-as">as Liam</span></span><span class="role-title">The Scent of My Fated Luna</span><span class="role-meta"><span>Vertical drama &middot; 2025</span><b>IMDb &#8599;</b></span></a></li>
+        <li class="role"><a data-edit-link="feat-1" href="https://www.imdb.com/title/tt41379668/" rel="noopener"><span class="role-poster"><img data-edit="feat-1" srcset="assets/featured/super-system-400.webp 400w, assets/featured/super-system.webp 824w" sizes="(max-width: 700px) 44vw, 290px" src="assets/featured/super-system.webp" alt="Super System Gets Me 3 Girls poster" loading="lazy" decoding="async" width="824" height="1080"><span class="role-as" data-edit-text="feat-1.as">as Toby</span></span><span class="role-title" data-edit-text="feat-1.title">Super System Gets Me 3 Girls</span><span class="role-meta"><span data-edit-text="feat-1.meta">Vertical drama · 2026</span><b>IMDb &#8599;</b></span></a></li>
+        <li class="role"><a data-edit-link="feat-2" href="https://www.imdb.com/title/tt37284394/" rel="noopener"><span class="role-poster"><img data-edit="feat-2" srcset="assets/featured/sleeping-beauty-400.webp 400w, assets/featured/sleeping-beauty.webp 600w" sizes="(max-width: 700px) 44vw, 290px" src="assets/featured/sleeping-beauty.webp" alt="Sleeping Beauty and Three Brothers poster" loading="lazy" decoding="async" width="600" height="797"><span class="role-as" data-edit-text="feat-2.as">as Zeke</span></span><span class="role-title" data-edit-text="feat-2.title">Sleeping Beauty and Three Brothers</span><span class="role-meta"><span data-edit-text="feat-2.meta">Vertical drama · 2025</span><b>IMDb &#8599;</b></span></a></li>
+        <li class="role"><a data-edit-link="feat-3" href="https://www.imdb.com/title/tt38558185/" rel="noopener"><span class="role-poster"><img data-edit="feat-3" src="assets/featured/fated-luna.webp" alt="The Scent of My Fated Luna poster" loading="lazy" decoding="async" width="600" height="762"><span class="role-as" data-edit-text="feat-3.as">as Liam</span></span><span class="role-title" data-edit-text="feat-3.title">The Scent of My Fated Luna</span><span class="role-meta"><span data-edit-text="feat-3.meta">Vertical drama · 2025</span><b>IMDb &#8599;</b></span></a></li>
       </ul>
     </div>
   </section>
@@ -319,12 +319,12 @@
     <div class="wrap">
       <div class="sec-head"><p class="kicker">Headshots</p><h2 class="display" id="photos-title">Photos</h2></div>
       <ul class="gallery" data-gallery>
-        <li><button type="button"><img srcset="assets/photos/close-up-480.webp 480w, assets/photos/close-up-900.webp 900w" sizes="(max-width: 700px) 46vw, 380px" src="assets/photos/close-up-900.webp" data-full="assets/photos/close-up.webp" alt="Close-up, looking straight at the camera" loading="lazy" decoding="async" width="900" height="1350"></button></li>
-        <li><button type="button"><img srcset="assets/photos/hoodie-480.webp 480w, assets/photos/hoodie-900.webp 900w" sizes="(max-width: 700px) 46vw, 380px" src="assets/photos/hoodie-900.webp" data-full="assets/photos/hoodie.webp" alt="Grey hoodie, three-quarter turn" loading="lazy" decoding="async" width="900" height="1350"></button></li>
-        <li><button type="button"><img srcset="assets/photos/black-shirt-480.webp 480w, assets/photos/black-shirt-900.webp 900w" sizes="(max-width: 700px) 46vw, 380px" src="assets/photos/black-shirt-900.webp" data-full="assets/photos/black-shirt.webp" alt="Black shirt, seated" loading="lazy" decoding="async" width="900" height="1350" style="object-position:50% 12%"></button></li>
-        <li><button type="button"><img srcset="assets/photos/headshot-0-00-400.webp 400w, assets/photos/headshot-0-00-800.webp 800w" sizes="(max-width: 700px) 46vw, 380px" src="assets/photos/headshot-0-00-800.webp" data-full="assets/photos/headshot-0-00.webp" alt="Smiling, white T-shirt, black and white" loading="lazy" decoding="async" width="800" height="1000"></button></li>
-        <li><button type="button"><img srcset="assets/photos/headshot-0-01-400.webp 400w, assets/photos/headshot-0-01-800.webp 800w" sizes="(max-width: 700px) 46vw, 380px" src="assets/photos/headshot-0-01-800.webp" data-full="assets/photos/headshot-0-01.webp" alt="Chin on hand, palm-print shirt, black and white" loading="lazy" decoding="async" width="800" height="1000"></button></li>
-        <li><button type="button"><img srcset="assets/photos/headshot-0-02-400.webp 400w, assets/photos/headshot-0-02-800.webp 800w" sizes="(max-width: 700px) 46vw, 380px" src="assets/photos/headshot-0-02-800.webp" data-full="assets/photos/headshot-0-02.webp" alt="Serious, half in shadow, black and white" loading="lazy" decoding="async" width="800" height="1000"></button></li>
+        <li><button type="button"><img data-edit="photo-1" srcset="assets/photos/close-up-480.webp 480w, assets/photos/close-up-900.webp 900w, assets/photos/close-up.webp 1600w" sizes="(max-width: 700px) 46vw, 380px" src="assets/photos/close-up-900.webp" alt="Close-up, looking straight at the camera" loading="lazy" decoding="async" width="900" height="1350"></button></li>
+        <li><button type="button"><img data-edit="photo-2" srcset="assets/photos/hoodie-480.webp 480w, assets/photos/hoodie-900.webp 900w, assets/photos/hoodie.webp 1600w" sizes="(max-width: 700px) 46vw, 380px" src="assets/photos/hoodie-900.webp" alt="Grey hoodie, three-quarter turn" loading="lazy" decoding="async" width="900" height="1350"></button></li>
+        <li><button type="button"><img data-edit="photo-3" srcset="assets/photos/black-shirt-480.webp 480w, assets/photos/black-shirt-900.webp 900w, assets/photos/black-shirt.webp 1600w" sizes="(max-width: 700px) 46vw, 380px" src="assets/photos/black-shirt-900.webp" alt="Black shirt, seated" loading="lazy" decoding="async" width="900" height="1350" style="object-position:50% 12%"></button></li>
+        <li><button type="button"><img data-edit="photo-4" srcset="assets/photos/headshot-0-00-400.webp 400w, assets/photos/headshot-0-00-800.webp 800w, assets/photos/headshot-0-00.webp 960w" sizes="(max-width: 700px) 46vw, 380px" src="assets/photos/headshot-0-00-800.webp" alt="Smiling, white T-shirt, black and white" loading="lazy" decoding="async" width="800" height="1000"></button></li>
+        <li><button type="button"><img data-edit="photo-5" srcset="assets/photos/headshot-0-01-400.webp 400w, assets/photos/headshot-0-01-800.webp 800w, assets/photos/headshot-0-01.webp 960w" sizes="(max-width: 700px) 46vw, 380px" src="assets/photos/headshot-0-01-800.webp" alt="Chin on hand, palm-print shirt, black and white" loading="lazy" decoding="async" width="800" height="1000"></button></li>
+        <li><button type="button"><img data-edit="photo-6" srcset="assets/photos/headshot-0-02-400.webp 400w, assets/photos/headshot-0-02-800.webp 800w, assets/photos/headshot-0-02.webp 960w" sizes="(max-width: 700px) 46vw, 380px" src="assets/photos/headshot-0-02-800.webp" alt="Serious, half in shadow, black and white" loading="lazy" decoding="async" width="800" height="1000"></button></li>
       </ul>
     </div>
   </section>
@@ -332,10 +332,10 @@
   <section class="credits-sec" id="credits" aria-labelledby="credits-title">
     <div class="wrap">
       <div class="sec-head"><p class="kicker">Full list</p><h2 class="display" id="credits-title">Credits</h2></div>
-      <div class="roll">
+      <div class="roll" data-edit-credits>
         <h3>Vertical drama</h3>
         <div class="roll-row"><span class="roll-role">Toby</span><span class="roll-title">Super System Gets Me 3 Girls<small>2026</small></span></div>
-        <div class="roll-row"><span class="roll-role">Jeffrey&rsquo;s Assistant</span><span class="roll-title">Heiress&rsquo;s Ballet Revenge<small>2025</small></span></div>
+        <div class="roll-row"><span class="roll-role">Jeffrey’s Assistant</span><span class="roll-title">Heiress’s Ballet Revenge<small>2025</small></span></div>
         <div class="roll-row"><span class="roll-role">Cast</span><span class="roll-title">Mission: To Love the Enemy<small>2025</small></span></div>
         <div class="roll-row"><span class="roll-role">Liam Dawson</span><span class="roll-title">The Scent of My Fated Luna<small>2025</small></span></div>
         <div class="roll-row"><span class="roll-role">Zeke Newsome</span><span class="roll-title">Sleeping Beauty and Three Brothers<small>2025</small></span></div>
@@ -346,8 +346,8 @@
         <div class="roll-row"><span class="roll-role">Lewis</span><span class="roll-title">My Poor Ex-Wife Is a Heiress<small>2024</small></span></div>
         <h3>Series</h3>
         <div class="roll-row"><span class="roll-role">Jason</span><span class="roll-title">Love Beyond Sight<small>2026</small></span></div>
-        <div class="roll-end"></div>
       </div>
+      <div class="roll-end"></div>
     </div>
   </section>
 

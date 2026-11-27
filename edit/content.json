@@ -1,0 +1,325 @@
+{
+  "version": 1,
+  "slots": {
+    "hero": {
+      "src": "assets/photos/hero-smile.webp",
+      "srcset": [],
+      "width": 1280,
+      "height": 1600,
+      "alt": "Noah Stephens, smiling, black and white headshot",
+      "poster": null,
+      "captions": {},
+      "link": null
+    },
+    "scene-1": {
+      "src": "assets/video/scene-1.mp4",
+      "srcset": [],
+      "poster": {
+        "src": "assets/video/scene-1.jpg",
+        "srcset": []
+      },
+      "duration": 136,
+      "captions": {
+        "title": "The living room"
+      },
+      "link": null
+    },
+    "scene-2": {
+      "src": "assets/video/scene-2.mp4",
+      "srcset": [],
+      "poster": {
+        "src": "assets/video/scene-2.jpg",
+        "srcset": []
+      },
+      "duration": 153,
+      "captions": {
+        "title": "Late night"
+      },
+      "link": null
+    },
+    "closeup": {
+      "src": "assets/photos/close-up.webp",
+      "srcset": [
+        [
+          "assets/photos/close-up-900.webp",
+          900
+        ],
+        [
+          "assets/photos/close-up.webp",
+          1600
+        ]
+      ],
+      "width": 1600,
+      "height": 2400,
+      "alt": "",
+      "poster": null,
+      "captions": {},
+      "link": null
+    },
+    "feat-1": {
+      "src": "assets/featured/super-system.webp",
+      "srcset": [
+        [
+          "assets/featured/super-system-400.webp",
+          400
+        ],
+        [
+          "assets/featured/super-system.webp",
+          824
+        ]
+      ],
+      "width": 824,
+      "height": 1080,
+      "alt": "Super System Gets Me 3 Girls poster",
+      "poster": null,
+      "captions": {
+        "as": "as Toby",
+        "title": "Super System Gets Me 3 Girls",
+        "meta": "Vertical drama · 2026"
+      },
+      "link": "https://www.imdb.com/title/tt41379668/"
+    },
+    "feat-2": {
+      "src": "assets/featured/sleeping-beauty.webp",
+      "srcset": [
+        [
+          "assets/featured/sleeping-beauty-400.webp",
+          400
+        ],
+        [
+          "assets/featured/sleeping-beauty.webp",
+          600
+        ]
+      ],
+      "width": 600,
+      "height": 797,
+      "alt": "Sleeping Beauty and Three Brothers poster",
+      "poster": null,
+      "captions": {
+        "as": "as Zeke",
+        "title": "Sleeping Beauty and Three Brothers",
+        "meta": "Vertical drama · 2025"
+      },
+      "link": "https://www.imdb.com/title/tt37284394/"
+    },
+    "feat-3": {
+      "src": "assets/featured/fated-luna.webp",
+      "srcset": [],
+      "width": 600,
+      "height": 762,
+      "alt": "The Scent of My Fated Luna poster",
+      "poster": null,
+      "captions": {
+        "as": "as Liam",
+        "title": "The Scent of My Fated Luna",
+        "meta": "Vertical drama · 2025"
+      },
+      "link": "https://www.imdb.com/title/tt38558185/"
+    },
+    "photo-1": {
+      "src": "assets/photos/close-up-900.webp",
+      "srcset": [
+        [
+          "assets/photos/close-up-480.webp",
+          480
+        ],
+        [
+          "assets/photos/close-up-900.webp",
+          900
+        ],
+        [
+          "assets/photos/close-up.webp",
+          1600
+        ]
+      ],
+      "width": 900,
+      "height": 1350,
+      "alt": "Close-up, looking straight at the camera",
+      "poster": null,
+      "captions": {},
+      "link": null
+    },
+    "photo-2": {
+      "src": "assets/photos/hoodie-900.webp",
+      "srcset": [
+        [
+          "assets/photos/hoodie-480.webp",
+          480
+        ],
+        [
+          "assets/photos/hoodie-900.webp",
+          900
+        ],
+        [
+          "assets/photos/hoodie.webp",
+          1600
+        ]
+      ],
+      "width": 900,
+      "height": 1350,
+      "alt": "Grey hoodie, three-quarter turn",
+      "poster": null,
+      "captions": {},
+      "link": null
+    },
+    "photo-3": {
+      "src": "assets/photos/black-shirt-900.webp",
+      "srcset": [
+        [
+          "assets/photos/black-shirt-480.webp",
+          480
+        ],
+        [
+          "assets/photos/black-shirt-900.webp",
+          900
+        ],
+        [
+          "assets/photos/black-shirt.webp",
+          1600
+        ]
+      ],
+      "width": 900,
+      "height": 1350,
+      "alt": "Black shirt, seated",
+      "poster": null,
+      "captions": {},
+      "link": null
+    },
+    "photo-4": {
+      "src": "assets/photos/headshot-0-00-800.webp",
+      "srcset": [
+        [
+          "assets/photos/headshot-0-00-400.webp",
+          400
+        ],
+        [
+          "assets/photos/headshot-0-00-800.webp",
+          800
+        ],
+        [
+          "assets/photos/headshot-0-00.webp",
+          960
+        ]
+      ],
+      "width": 800,
+      "height": 1000,
+      "alt": "Smiling, white T-shirt, black and white",
+      "poster": null,
+      "captions": {},
+      "link": null
+    },
+    "photo-5": {
+      "src": "assets/photos/headshot-0-01-800.webp",
+      "srcset": [
+        [
+          "assets/photos/headshot-0-01-400.webp",
+          400
+        ],
+        [
+          "assets/photos/headshot-0-01-800.webp",
+          800
+        ],
+        [
+          "assets/photos/headshot-0-01.webp",
+          960
+        ]
+      ],
+      "width": 800,
+      "height": 1000,
+      "alt": "Chin on hand, palm-print shirt, black and white",
+      "poster": null,
+      "captions": {},
+      "link": null
+    },
+    "photo-6": {
+      "src": "assets/photos/headshot-0-02-800.webp",
+      "srcset": [
+        [
+          "assets/photos/headshot-0-02-400.webp",
+          400
+        ],
+        [
+          "assets/photos/headshot-0-02-800.webp",
+          800
+        ],
+        [
+          "assets/photos/headshot-0-02.webp",
+          960
+        ]
+      ],
+      "width": 800,
+      "height": 1000,
+      "alt": "Serious, half in shadow, black and white",
+      "poster": null,
+      "captions": {},
+      "link": null
+    }
+  },
+  "credits": [
+    {
+      "heading": "Vertical drama",
+      "rows": [
+        {
+          "title": "Super System Gets Me 3 Girls",
+          "role": "Toby",
+          "year": "2026"
+        },
+        {
+          "title": "Heiress’s Ballet Revenge",
+          "role": "Jeffrey’s Assistant",
+          "year": "2025"
+        },
+        {
+          "title": "Mission: To Love the Enemy",
+          "role": "Cast",
+          "year": "2025"
+        },
+        {
+          "title": "The Scent of My Fated Luna",
+          "role": "Liam Dawson",
+          "year": "2025"
+        },
+        {
+          "title": "Sleeping Beauty and Three Brothers",
+          "role": "Zeke Newsome",
+          "year": "2025"
+        },
+        {
+          "title": "Breaking Chains for a New Life",
+          "role": "Daniel Foster",
+          "year": "2025"
+        },
+        {
+          "title": "One Night Stand with My Stepbrother",
+          "role": "Lucian",
+          "year": "2025"
+        },
+        {
+          "title": "Billionaire Twins: Daddy, Please Take Mommy",
+          "role": "Liam",
+          "year": "2024"
+        },
+        {
+          "title": "Flash Marriage with the Secret Heiress",
+          "role": "Tom Astor",
+          "year": "2024"
+        },
+        {
+          "title": "My Poor Ex-Wife Is a Heiress",
+          "role": "Lewis",
+          "year": "2024"
+        }
+      ]
+    },
+    {
+      "heading": "Series",
+      "rows": [
+        {
+          "title": "Love Beyond Sight",
+          "role": "Jason",
+          "year": "2026"
+        }
+      ]
+    }
+  ]
+}
